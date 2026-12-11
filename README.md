@@ -14,7 +14,5 @@ Técnico en Analista Programador (INACAP, titulación mar-2027) · Concepción, 
 
 TypeScript · React · Node.js · Python (Django, FastAPI) · PostgreSQL · Vitest / Testing Library / TDD · GitHub Actions · Linux · Kotlin (Jetpack Compose) · ESP32
 
-## Contacto
-
-- `samuelmendoza.dev@gmail.com`
+## Disponibilidad
 - Disponible para comenzar de inmediato · part-time o full-time · Concepción (híbrido/presencial) y remoto nacional
